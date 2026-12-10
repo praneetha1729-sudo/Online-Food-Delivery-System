@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Food Delivery System</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff3e0;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #d35400;
+        }
+
+        .container {
+            background-color: white;
+            width: 80%;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        button {
+            background-color: #e67e22;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #d35400;
+        }
+
+        .restaurant {
+            background-color: #fff8ed;
+            border: 1px solid #f0c99a;
+            padding: 15px;
+            margin: 15px;
+            border-radius: 8px;
+        }
+
+        h3 {
+            color: #d35400;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Online Food Delivery System</h1>
+
+        <p>View Available Restaurants</p>
+
+        <button onclick="loadRestaurants()">
+            Load Restaurants
+        </button>
+
+        <div id="restaurantList"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
